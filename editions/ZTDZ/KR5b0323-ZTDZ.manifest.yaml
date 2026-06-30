@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0323/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5b0323/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 靈寶淨明院行遣式
+  date: '2015-08-29 00:16:30.140352'
+  source:
+    repository: kanripo
+    path: KR5b0323
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0323_000-ZTDZ.yaml, hash: 'sha256:cbf1498c1a08d7e4e3851d6d9eabaf212e5127f384907468cbe833cfa284ae67'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0323_000-ZTDZ.markers.yaml, hash: 'sha256:348c0801d5295ae1834e6d5e34266ecc8ced3e7058198c067f93a8b16dd33bfb'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0323_SJB_000-110336c
+    span:
+    - body
+    - 0
+    - 4069
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:cbc32fa9589cdcb942ed856f040a862f4adae10afc1fe32ad1dd4804b9fab707
